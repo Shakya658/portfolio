@@ -1,58 +1,29 @@
-# Shirish Man Shakya — Data Analytics Portfolio
+# Shirish Man Shakya — Data Analyst
 
-A responsive portfolio showcasing end-to-end data analytics, business intelligence and predictive modelling projects. The site is built with semantic HTML, custom CSS and vanilla JavaScript, with no front-end framework or build step.
+[Open the portfolio](https://shakya658.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/shirish-man-shakya/) · [Email](mailto:shirishshakya4@gmail.com)
 
-## Live Website
+My portfolio covers business intelligence, predictive modelling and data operations. The site runs on GitHub Pages using plain HTML, CSS and JavaScript, with locally hosted artwork and fonts.
 
-[shakya658.github.io/portfolio](https://shakya658.github.io/portfolio/)
+## Selected work
 
-## Featured Projects
+| Project | Focus |
+| --- | --- |
+| [FreshMart](https://shakya658.github.io/portfolio/#freshmart) | Grocery waste, markdown timing and recovery in Excel |
+| [HarbourMetrics](https://shakya658.github.io/portfolio/#harbourmetrics) | Comparing subscription plans by revenue and customer count in PostgreSQL and Power BI |
+| [Customer churn](https://shakya658.github.io/portfolio/#telecom) | Explainable churn modelling with Python, XGBoost, SHAP and Streamlit |
+| [Retail sales pipeline](https://shakya658.github.io/portfolio/#retail) | Customer segments and fulfilment across nine source tables |
+| [Hospital readmissions](https://shakya658.github.io/portfolio/#readmission) | Model evaluation for an educational readmission risk prototype |
+| [Cancer risk groups](https://shakya658.github.io/portfolio/#genomics) | My UTS capstone on clustering multi-omics data |
 
-- **HarbourMetrics:** SaaS revenue and retention analytics using PostgreSQL, Power BI and DAX
-- **Customer Churn Prediction:** XGBoost modelling and a Streamlit application built from 7,043 telecom customer records
-- **Retail Sales Analytics Pipeline:** PostgreSQL Medallion Architecture and Power BI pipeline covering more than 1.6 million rows
-- **30-Day Hospital Readmission Risk:** Explainable clinical prediction using XGBoost, SHAP, Optuna and Streamlit
-- **Cancer Risk Stratification:** UTS capstone using multi-omics data, clustering, PCA and SHAP
+FreshMart and HarbourMetrics use synthetic data. The retail pipeline uses the Brazilian Olist dataset with simulated Australian region labels. The health projects are for research and education only.
 
-## Technology
+## Development
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts
-- GitHub Pages
+Run `python3 -m http.server 8000` from the repository root and open [localhost](http://localhost:8000/). No build step or API keys are needed.
 
-## Project Structure
+- `index.html` holds the copy, case studies, links and chart values.
+- `assets/portfolio.css` defines the layout, typography and artwork positions.
+- `assets/portfolio.js` adds the filters, shareable project dialogs, chart controls and mobile navigation.
+- `assets/type/` includes Inter, DM Sans and DM Mono with the accompanying SIL Open Font License files.
 
-```text
-portfolio/
-├── index.html
-├── README.md
-└── assets/
-    ├── style.css
-    ├── main.js
-    ├── Shirish_Man_Shakya_Resume.pdf
-    ├── photo.jpg
-    ├── about-photo.jpg
-    ├── proj-harbour.jpg
-    ├── proj-churn.jpg
-    ├── proj-retail.jpg
-    ├── proj-clinical.jpg
-    └── proj-genomics.jpg
-```
-
-## Run Locally
-
-From the project directory, start a simple local server:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in a browser.
-
-## Contact
-
-- [LinkedIn](https://linkedin.com/in/shirish-man-shakya)
-- [GitHub](https://github.com/Shakya658)
-- Email: shirishshakya4@gmail.com
+The case studies are accessible as linked articles when JavaScript is disabled.

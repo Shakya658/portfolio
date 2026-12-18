@@ -1,811 +1,301 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shirish Man Shakya is a Sydney-based Data Analyst with experience in SQL, Power BI, Python, data quality, business intelligence and predictive analytics." />
-  <meta name="theme-color" content="#080808" />
-  <title>Shirish Man Shakya | Data Analyst &amp; Business Intelligence</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="assets/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shirish Man Shakya — Data Analyst in Sydney</title>
+  <meta name="description" content="I'm Shirish, a data analyst in Sydney. Explore my SQL, Power BI, Excel and machine learning projects, from supermarket markdowns to telecom churn.">
+  <meta name="theme-color" content="#f9f8f4">
+  <meta property="og:title" content="Shirish Man Shakya — Data Analyst">
+  <meta property="og:description" content="Six projects in business intelligence and machine learning, with dashboards, code and the questions behind the work.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shakya658.github.io/portfolio/assets/shirish.webp">
+  <meta property="og:image:alt" content="Shirish between Kathmandu and Sydney.">
+  <link rel="canonical" href="https://shakya658.github.io/portfolio/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/type/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/shirish.webp" as="image">
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <script src="assets/portfolio.js" defer></script>
 </head>
-<body>
-
-  <!-- AMBIENT BACKGROUND -->
-  <div class="ambient" aria-hidden="true">
-    <div class="ambient__blob ambient__blob--1"></div>
-    <div class="ambient__blob ambient__blob--2"></div>
-    <div class="ambient__blob ambient__blob--3"></div>
-    <div class="ambient__grid"></div>
-  </div>
-
-  <!-- NAV -->
-  <nav id="nav" aria-label="Primary navigation">
-    <div class="nav__inner">
-      <a href="#hero" class="nav__logo" aria-label="Shirish Man Shakya — home">
-        SMS<span class="nav__logo-dot" aria-hidden="true">.</span>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="resume" viewBox="0 0 24 24"><path d="M6 2.8h8l5.5 5.5V20a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 20V4.3A1.5 1.5 0 0 1 6 2.8Z"/><path d="M13.5 2.8v6h6M8.5 13h7m-7 4h5"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.4 11.4 0 0 0-3.6 22.2c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.3-3.9-1.3-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.6 0-1.2.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.7 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1a4.5 4.5 0 0 1 1.2 3.1c0 4.4-2.7 5.3-5.3 5.6.5.4.8 1 .8 2.1v3.1c0 .3.2.7.8.6A11.4 11.4 0 0 0 12 .9Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3.2 1.4h17.6c1 0 1.8.8 1.8 1.8v17.6c0 1-.8 1.8-1.8 1.8H3.2c-1 0-1.8-.8-1.8-1.8V3.2c0-1 .8-1.8 1.8-1.8Zm4.6 18V9.3H4.6v10.1ZM6.2 7.9a1.9 1.9 0 1 0 0-3.8 1.9 1.9 0 1 0 0 3.8Zm7 11.5v-5c0-1.4.3-2.7 2-2.7 1.7 0 1.7 1.6 1.7 2.8v4.9h3.2v-5.5c0-2.7-.6-4.8-3.8-4.8a3.3 3.3 0 0 0-3 1.7h-.1V9.3h-3v10.1Z" fill-rule="evenodd"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="1.7" y="4.2" width="20.6" height="15.6" rx="2.5"/><path d="m2.8 6 8 6.1q1.2.9 2.4 0l8-6.1"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M16 5c0-1.1-.9-2-2-2H5a2 2 0 0 0-2 2v9c0 1.1.9 2 2 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="star" viewBox="0 0 28 28"><path stroke-width="3.6" stroke-linecap="butt" d="M14 0v28M0 14h28M4.1 4.1l19.8 19.8m0-19.8L4.1 23.9"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap headrow">
+      <a href="#top" class="wordmark" aria-label="Shirish Man Shakya, home">SMS<span>.</span></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button resume" href="assets/Shirish_Man_Shakya_Resume.pdf" target="_blank" rel="noopener" aria-label="Open résumé PDF in a new tab">
+        <svg class="icon" aria-hidden="true"><use href="#resume"/></svg>Résumé
       </a>
-
-      <button class="nav__hamburger" id="navHamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
-
-      <ul class="nav__links" id="navLinks" role="list">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <a
-        href="assets/Shirish_Man_Shakya_Resume.pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="nav__resume-btn"
-        aria-label="View Shirish Man Shakya's resume (opens in a new tab)"
-      >
-        <span>Resume</span>
-        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false">
-          <path d="M6 1v7M3 5l3 3 3-3M1 10h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </a>
+      <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open menu" hidden><span></span><span></span></button>
     </div>
-  </nav>
-
-  <!-- HERO -->
-  <section id="hero" class="hero" aria-label="Introduction">
-    <div class="hero__inner">
-
-      <!-- Text column -->
-      <div class="hero__text">
-        <div class="hero__available" role="status">
-          <span class="hero__dot" aria-hidden="true"></span>
-          Open to opportunities across Australia
-        </div>
-
-        <p class="hero__eyebrow">Data Analyst &middot; Business Intelligence &middot; Predictive Analytics</p>
-
-        <h1 class="hero__name">
-          Shirish<br />
-          <span class="hero__name-accent">Man</span> Shakya
-        </h1>
-
-        <p class="hero__desc">
-          UTS Master of Data Science graduate with hands-on experience using SQL, Power&nbsp;BI and Python
-          to turn complex data into clear business insights. My work covers commercial reporting,
-          customer analytics, data quality and predictive modelling.
-        </p>
-
-        <dl class="hero__stats" aria-label="Key achievements">
-          <div class="hero__stat">
-            <dt class="hero__stat-label">End-to-end projects</dt>
-            <dd class="hero__stat-value">5</dd>
+  </header>
+  <main id="main">
+    <section id="hero" class="wrap hero" aria-labelledby="name">
+      <div class="hero-text">
+        <div class="overline mono"><svg class="icon star" aria-hidden="true"><use href="#star"/></svg>Data analyst <span class="rule"></span> Sydney, AU</div>
+        <h1 id="name">Shirish Man<br>Shakya<span>.</span></h1>
+        <p class="intro">I build dashboards and predictive models with <strong>SQL, Power BI and Python.</strong> Some of my best questions come from working the night shift at a supermarket.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">View my work</a>
+          <div class="social" aria-label="Social and email links">
+            <a href="https://github.com/Shakya658" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+            <a href="https://www.linkedin.com/in/shirish-man-shakya/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
+            <a href="mailto:shirishshakya4@gmail.com" aria-label="Email Shirish" title="Email Shirish"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
           </div>
-          <div class="hero__stat-sep" aria-hidden="true"></div>
-          <div class="hero__stat">
-            <dt class="hero__stat-label">Customer records analysed</dt>
-            <dd class="hero__stat-value">7K+</dd>
-          </div>
-          <div class="hero__stat-sep" aria-hidden="true"></div>
-          <div class="hero__stat">
-            <dt class="hero__stat-label">Capstone grade</dt>
-            <dd class="hero__stat-value">HD</dd>
-          </div>
-        </dl>
-
-        <div class="hero__ctas">
-          <a href="#projects" class="btn btn--primary">
-            View Projects
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" focusable="false">
-              <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-          <a href="#contact" class="btn btn--ghost">Get in touch</a>
         </div>
       </div>
-
-      <!-- Visual column -->
-      <div class="hero__visual" aria-hidden="true">
-        <div class="hero__portrait-wrap" id="heroPortrait">
-          <img
-            src="assets/photo.jpg"
-            alt="Portrait of Shirish Man Shakya"
-            class="hero__portrait"
-            width="260"
-            height="260"
-            loading="eager"
-            onerror="document.getElementById('heroPortrait').classList.add('hero__portrait-wrap--fallback')"
-          />
-          <div class="hero__portrait-fallback">
-            <span class="hero__portrait-initials">SMS</span>
-            <p class="hero__portrait-hint">
-              Add your photo at<br />
-              <code>assets/photo.jpg</code>
-            </p>
-          </div>
-          <div class="hero__portrait-ring"></div>
-        </div>
-
-        <div class="hero__card hero__card--auc">
-          <span class="hero__card-label">Models compared</span>
-          <span class="hero__card-value">3</span>
-          <span class="hero__card-sub">Churn analysis &middot; ML</span>
-        </div>
-
-        <div class="hero__card hero__card--gpa">
-          <span class="hero__card-label">GPA</span>
-          <span class="hero__card-value">6.09<span class="hero__card-denom">/7</span></span>
-          <span class="hero__card-sub">UTS Master of Data Science</span>
-        </div>
-
-        <div class="hero__card hero__card--rows">
-          <span class="hero__card-label">Records processed</span>
-          <span class="hero__card-value">1.6M<span class="hero__card-denom">+</span></span>
-          <span class="hero__card-sub">Retail analytics pipeline</span>
-        </div>
+      <div class="portrait">
+        <img width="1374" height="1145" fetchpriority="high" alt="A print collage of Shirish between a Kathmandu temple, the Himalayas and Sydney Harbour." src="assets/shirish.webp">
       </div>
-    </div>
+    </section>
 
-    <div class="hero__scroll" aria-hidden="true">
-      <div class="hero__scroll-line"></div>
-    </div>
-  </section>
-
-
-  <!-- ABOUT -->
-  <section id="about" class="section" aria-labelledby="about-title">
-    <div class="section__inner">
-
-      <header class="section__header reveal">
-        <p class="section__tag">01 &middot; About</p>
-        <h2 class="section__title" id="about-title">Background</h2>
-      </header>
-
-      <div class="about__grid">
-        <div class="about__text reveal">
-          <p>
-            I'm a data analyst who gets genuinely excited about messy datasets. Most of my project work
-            sits somewhere between SQL pipeline engineering and ML modelling, with a lot of Power&nbsp;BI
-            and stakeholder communication in between. I like problems where the answer actually changes
-            what a team does next.
-          </p>
-          <p>
-            Before moving to Sydney, I managed IT systems, databases and reporting processes for a school
-            in Kathmandu. I also helped move more than 50 students and staff to remote operations during
-            COVID-19. That experience taught me that useful analytics depends on reliable data, practical
-            systems and clear communication. I'm an ACS member, currently completing my Professional Year,
-            and looking for Data Analyst, BI Analyst and related analytics opportunities.
-          </p>
-
-          <div class="about__photo-wrap reveal reveal-delay-2">
-            <img
-              src="assets/about-photo.jpg"
-              alt="Shirish at work"
-              class="about__photo"
-              width="800"
-              height="600"
-              loading="lazy"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"
-            />
-            <div class="about__photo-placeholder" aria-hidden="true">
-              <span>📸</span>
-              <p>Casual photo<br /><code>assets/about-photo.jpg</code></p>
-            </div>
-          </div>
+    <span id="projects"></span>
+    <section id="work" class="wrap section" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected work<span>.</span></h2>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="bi" aria-pressed="false" aria-label="Business intelligence"><span class="long">Business intelligence</span><span class="abbr">BI &amp; SQL</span></button>
+          <button data-filter="ml" aria-pressed="false">Machine learning</button>
         </div>
-
-        <aside class="about__sidebar reveal reveal-delay-2">
-          <ul class="meta-list" role="list">
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">📍</span>
-              <span>Sydney, NSW 2000</span>
-            </li>
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">🎓</span>
-              <span>UTS Master of Data Science</span>
-            </li>
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">💼</span>
-              <span>Open to Data Analyst and BI opportunities</span>
-            </li>
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">🤝</span>
-              <span>ACS Member</span>
-            </li>
-            <li class="meta-item">
-              <span class="meta-icon" aria-hidden="true">🌏</span>
-              <span>Full working rights</span>
-            </li>
-          </ul>
-
-          <div class="about__tech-note">
-            <p class="about__tech-note-label">Currently working on</p>
-            <div class="about__tech-tags">
-              <span class="tag">PL-300</span>
-              <span class="tag">dbt</span>
-              <span class="tag">GCP</span>
-              <span class="tag">AI Agents</span>
-            </div>
-          </div>
-        </aside>
+        <span class="sr" role="status" id="results"></span>
       </div>
-    </div>
-  </section>
+      <div class="grid" id="skills">
+        <a class="project" href="#freshmart" data-category="bi">
+          <div class="cover grocery"></div>
+          <h3>FreshMart</h3>
+          <p>When should a supermarket mark down stock?</p>
+          <div class="tools">Excel · Power Query · DAX</div>
+        </a>
+        <a class="project" href="#harbourmetrics" data-category="bi">
+          <div class="cover harbour"></div>
+          <h3>HarbourMetrics</h3>
+          <p>Which subscription plans bring in the most revenue?</p>
+          <div class="tools">PostgreSQL · Power BI · DAX</div>
+        </a>
+        <a class="project" href="#telecom" data-category="ml">
+          <div class="cover telecom"></div>
+          <h3>Customer churn</h3>
+          <p>What makes a telecom customer likely to leave?</p>
+          <div class="tools">Python · XGBoost · Streamlit</div>
+        </a>
+        <a class="project" href="#retail" data-category="bi">
+          <div class="cover retail"></div>
+          <h3>Retail sales pipeline</h3>
+          <p>Which customers account for the most revenue?</p>
+          <div class="tools">PostgreSQL · Power BI · RFM</div>
+        </a>
+        <a class="project" href="#readmission" data-category="ml">
+          <div class="cover hospital"></div>
+          <h3>Hospital readmissions</h3>
+          <p>Can a model flag a return to hospital within 30 days?</p>
+          <div class="tools">Python · Optuna · SHAP</div>
+        </a>
+        <a class="project" href="#genomics" data-category="ml">
+          <div class="cover dna"></div>
+          <h3>Cancer risk groups</h3>
+          <p>Can four types of molecular data reveal distinct patient groups?</p>
+          <div class="tools">Python · PCA · Clustering</div>
+        </a>
+      </div>
+    </section>
 
+    <section id="about" class="wrap section about" aria-labelledby="about-title">
+      <figure class="photo">
+        <img loading="lazy" width="1277" height="957" src="assets/about-photo.jpg" alt="Shirish in a blue jumper, standing on a fallen log beside a river.">
+      </figure>
+      <div class="bio">
+        <h2 id="about-title">About me<span>.</span></h2>
+        <p>I looked after the databases and IT systems at a school in Kathmandu. When lockdown hit, I helped more than 50 staff and students move online. I still think about that job when I build a dashboard. Can the person who needs it use it without me in the room?</p>
+        <p>I moved to Sydney for my master’s at UTS and worked nights at Coles alongside my degree. When you’re filling shelves, you notice how much difference a few hours can make to what sells. That’s the question I took into <a href="#freshmart">FreshMart</a>.</p>
+        <p>Outside work, I follow Manchester United. Some weeks I’d rather leave the stats alone.</p>
+      </div>
+    </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="section" aria-labelledby="projects-title">
-    <div class="section__inner">
-
-      <header class="section__header reveal">
-        <p class="section__tag">02 &middot; Featured Projects</p>
-        <h2 class="section__title" id="projects-title">Selected Work</h2>
-        <p class="section__subtitle">Five end-to-end projects across SaaS analytics, retail ops, customer retention, clinical AI, and cancer genomics. All solo work.</p>
-      </header>
-
-      <div class="projects__grid">
-
-        <!-- Project 0 — HarbourMetrics (newest) -->
-        <article class="project-card reveal" data-accent="green">
-          <div class="project-card__thumb">
-            <img
-              src="assets/proj-harbour.jpg"
-              alt="HarbourMetrics SaaS Revenue dashboard screenshot"
-              class="project-card__img"
-              width="800"
-              height="350"
-              loading="lazy"
-              onerror="this.closest('.project-card__thumb').classList.add('project-card__thumb--empty')"
-            />
-            <div class="project-card__thumb-placeholder" aria-hidden="true">
-              <div class="thumb-icon">📈</div>
-              <p>Screenshot: <code>assets/proj-harbour.jpg</code></p>
-            </div>
-            <span class="project-card__badge">SQL &middot; Power BI &middot; DAX</span>
-          </div>
-
-          <div class="project-card__body">
-            <div class="project-card__header">
-              <h3 class="project-card__title">HarbourMetrics: SaaS Revenue &amp; Retention Analytics</h3>
-              <span class="project-card__year">Solo &middot; 2026</span>
-            </div>
-
-            <p class="project-card__summary">
-              Built a SaaS analytics platform covering 2,000 simulated customers across 24 months.
-              Created PostgreSQL models for MRR, subscriber growth and churn, then developed an
-              executive Power BI dashboard using DAX and Power Query.
-            </p>
-
-            <div class="project-card__details">
-              <div class="detail">
-                <p class="detail__label">Key insights</p>
-                <p class="detail__text">Identified Enterprise customers as the largest source of revenue and found a period of Net MRR contraction in February</p>
-              </div>
-              <div class="detail">
-                <p class="detail__label">Method</p>
-                <p class="detail__text">PostgreSQL relational modelling, window functions and CTEs for KPI calculation; Power BI semantic modelling with DAX and Power Query</p>
-              </div>
-            </div>
-
-            <ul class="project-card__stack" role="list" aria-label="Technologies used">
-              <li><span class="tag tag--mono">PostgreSQL</span></li>
-              <li><span class="tag tag--mono">Power BI</span></li>
-              <li><span class="tag tag--mono">DAX</span></li>
-              <li><span class="tag tag--mono">SQL</span></li>
-              <li><span class="tag tag--mono">Data Modelling</span></li>
-              <li><span class="tag tag--mono">KPI Engineering</span></li>
-            </ul>
-
-            <div class="project-card__footer">
-              <a href="https://github.com/Shakya658/HarbourMetrics" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View HarbourMetrics project on GitHub (opens in new tab)">
-                View on GitHub
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false">
-                  <path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            </div>
-          </div>
+    <section id="experience" class="wrap section history" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience<span>.</span></h2>
+      <div class="timeline">
+        <article>
+          <div><h3>Coles Supermarkets</h3><p class="role">Night Fill Team Member · Sydney</p></div>
+          <div class="date">Jul 2023 – Present</div>
+          <p>I replenish stock on evening shifts and see first-hand how deliveries and shelf availability affect a busy store.</p>
         </article>
-
-        <!-- Project 1 -->
-        <article class="project-card reveal" data-accent="blue">
-          <div class="project-card__thumb">
-            <img
-              src="assets/proj-churn.jpg"
-              alt="Customer churn Streamlit application screenshot"
-              class="project-card__img"
-              width="800"
-              height="350"
-              loading="lazy"
-              onerror="this.closest('.project-card__thumb').classList.add('project-card__thumb--empty')"
-            />
-            <div class="project-card__thumb-placeholder" aria-hidden="true">
-              <div class="thumb-icon">📊</div>
-              <p>Screenshot: <code>assets/proj-churn.jpg</code></p>
-            </div>
-            <span class="project-card__badge">ML &middot; Python &middot; Streamlit</span>
-          </div>
-
-          <div class="project-card__body">
-            <div class="project-card__header">
-              <h3 class="project-card__title">Customer Churn Prediction &amp; Revenue Recovery</h3>
-              <span class="project-card__year">Solo &middot; 2024</span>
-            </div>
-
-            <p class="project-card__summary">
-              Analysed 7,043 telecom customer records to identify customers most at risk of leaving.
-              Compared Logistic Regression, Random Forest and XGBoost using a stratified
-              train-validation-test workflow, validation-based threshold tuning and SHAP explanations
-              for customer-level churn risk.
-            </p>
-
-            <div class="project-card__details">
-              <div class="detail">
-                <p class="detail__label">Key outcome</p>
-                <p class="detail__text">Built a self-service Streamlit application for customer-level churn-risk assessment, model comparison and explainable retention analysis</p>
-              </div>
-              <div class="detail">
-                <p class="detail__label">Method</p>
-                <p class="detail__text">Python, XGBoost, Scikit-learn, cross-validation, SHAP explainability and Streamlit</p>
-              </div>
-            </div>
-
-            <ul class="project-card__stack" role="list" aria-label="Technologies used">
-              <li><span class="tag tag--mono">Python</span></li>
-              <li><span class="tag tag--mono">Threshold Tuning</span></li>
-              <li><span class="tag tag--mono">XGBoost</span></li>
-              <li><span class="tag tag--mono">SHAP</span></li>
-              <li><span class="tag tag--mono">Streamlit</span></li>
-              <li><span class="tag tag--mono">Scikit-learn</span></li>
-            </ul>
-
-            <div class="project-card__footer">
-              <a href="https://github.com/Shakya658/customer-churn" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Customer Churn project on GitHub (opens in new tab)">
-                View on GitHub
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false">
-                  <path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            </div>
-          </div>
+        <article>
+          <div><h3>Invisible Technologies</h3><p class="role">Agent Operator, Data Operations &amp; Automation · Remote</p></div>
+          <div class="date">Aug 2022 – Jul 2024</div>
+          <p>I wrote Python scripts to pull billing data out of PDFs and checked incomplete or inconsistent records before they reached client reports.</p>
         </article>
-
-        <!-- Project 2 -->
-        <article class="project-card reveal reveal-delay-1" data-accent="violet">
-          <div class="project-card__thumb">
-            <img
-              src="assets/proj-retail.jpg"
-              alt="Retail analytics Power BI dashboard screenshot"
-              class="project-card__img"
-              width="800"
-              height="350"
-              loading="lazy"
-              onerror="this.closest('.project-card__thumb').classList.add('project-card__thumb--empty')"
-            />
-            <div class="project-card__thumb-placeholder" aria-hidden="true">
-              <div class="thumb-icon">🗄️</div>
-              <p>Screenshot: <code>assets/proj-retail.jpg</code></p>
-            </div>
-            <span class="project-card__badge">SQL &middot; PostgreSQL &middot; Power BI</span>
-          </div>
-
-          <div class="project-card__body">
-            <div class="project-card__header">
-              <h3 class="project-card__title">Retail Operations &amp; Sales Analytics Pipeline</h3>
-              <span class="project-card__year">Solo &middot; 2024</span>
-            </div>
-
-            <p class="project-card__summary">
-              Transformed 1.6&nbsp;million raw retail transactions across 9 relational tables into a
-              structured, automated reporting system. RFM segmentation found the top 12.3% of customers
-              generate 21.1% of revenue, while a large mid-tier segment (24.8%) contributed only 8.6%.
-              Also flagged the highest-volume market had only 86.82% on-time delivery.
-            </p>
-
-            <div class="project-card__details">
-              <div class="detail">
-                <p class="detail__label">Scale</p>
-                <p class="detail__text">1.6M+ rows, 9 relational tables, full Bronze → Silver → Gold Medallion pipeline in PostgreSQL</p>
-              </div>
-              <div class="detail">
-                <p class="detail__label">Techniques</p>
-                <p class="detail__text">PostgreSQL transformations, CTEs, window functions, RFM segmentation, cohort retention analysis and Power BI dashboards</p>
-              </div>
-            </div>
-
-            <ul class="project-card__stack" role="list" aria-label="Technologies used">
-              <li><span class="tag tag--mono">PostgreSQL</span></li>
-              <li><span class="tag tag--mono">Cohort Analysis</span></li>
-              <li><span class="tag tag--mono">Power BI</span></li>
-              <li><span class="tag tag--mono">SQL</span></li>
-              <li><span class="tag tag--mono">Medallion Architecture</span></li>
-              <li><span class="tag tag--mono">RFM Analysis</span></li>
-            </ul>
-
-            <div class="project-card__footer">
-              <a href="https://github.com/Shakya658/retail-sql-analytics" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Retail Analytics project on GitHub (opens in new tab)">
-                View on GitHub
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false">
-                  <path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            </div>
-          </div>
+        <article>
+          <div><h3>Tripura Secondary School</h3><p class="role">IT Systems &amp; Data Supervisor · Kathmandu</p></div>
+          <div class="date">Mar 2020 – Aug 2022</div>
+          <p>I managed school databases and reporting, maintained the network and helped staff and students switch to remote learning.</p>
         </article>
-
-        <!-- Project 3 -->
-        <article class="project-card reveal reveal-delay-2" data-accent="green">
-          <div class="project-card__thumb">
-            <img
-              src="assets/proj-clinical.jpg"
-              alt="Clinical readmission risk SHAP explainability dashboard"
-              class="project-card__img"
-              width="800"
-              height="350"
-              loading="lazy"
-              onerror="this.closest('.project-card__thumb').classList.add('project-card__thumb--empty')"
-            />
-            <div class="project-card__thumb-placeholder" aria-hidden="true">
-              <div class="thumb-icon">🏥</div>
-              <p>Screenshot: <code>assets/proj-clinical.jpg</code></p>
-            </div>
-            <span class="project-card__badge">XAI &middot; Clinical &middot; Python</span>
-          </div>
-
-          <div class="project-card__body">
-            <div class="project-card__header">
-              <h3 class="project-card__title">30-Day Hospital Readmission Risk</h3>
-              <span class="project-card__year">Solo &middot; 2025</span>
-            </div>
-
-            <p class="project-card__summary">
-              Analysed 101,766 hospital encounters and prepared a leakage-controlled modelling
-              dataset of 66,860 unique patients across 46 columns. Used stratified cross-validation,
-              Optuna tuning and SHAP to evaluate performance and explain the main risk factors through
-              a Streamlit application.
-            </p>
-
-            <div class="project-card__details">
-              <div class="detail">
-                <p class="detail__label">Scale</p>
-                <p class="detail__text">101,766 raw encounters, 66,860 unique patients after cleaning, 46 modelling columns and stratified 5-fold CV</p>
-              </div>
-              <div class="detail">
-                <p class="detail__label">Result</p>
-                <p class="detail__text">ROC AUC 0.67 on a difficult and highly imbalanced clinical prediction problem</p>
-              </div>
-            </div>
-
-            <ul class="project-card__stack" role="list" aria-label="Technologies used">
-              <li><span class="tag tag--mono">Python</span></li>
-              <li><span class="tag tag--mono">Pandas</span></li>
-              <li><span class="tag tag--mono">XGBoost</span></li>
-              <li><span class="tag tag--mono">SHAP</span></li>
-              <li><span class="tag tag--mono">Optuna</span></li>
-              <li><span class="tag tag--mono">Streamlit</span></li>
-            </ul>
-
-            <div class="project-card__footer">
-              <a href="https://github.com/Shakya658/clinical-readmission-risk" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Clinical Readmission project on GitHub (opens in new tab)">
-                View on GitHub
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false">
-                  <path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            </div>
-          </div>
+      </div>
+      <h2>Education<span>.</span></h2>
+      <div class="timeline">
+        <article>
+          <div><h3>University of Technology Sydney</h3><p class="role">Master of Data Science and Innovation</p></div>
+          <div class="date">2023 – 2025</div>
+          <p>Academic Excellence Scholarship · GPA 6.09/7<br>High Distinction for my <a href="#genomics">capstone project</a>.</p>
         </article>
-
-        <!-- Project 4 -->
-        <article class="project-card reveal reveal-delay-3" data-accent="amber">
-          <div class="project-card__thumb">
-            <img
-              src="assets/proj-genomics.jpg"
-              alt="Cancer risk stratification UMAP cluster plot"
-              class="project-card__img"
-              width="800"
-              height="350"
-              loading="lazy"
-              onerror="this.closest('.project-card__thumb').classList.add('project-card__thumb--empty')"
-            />
-            <div class="project-card__thumb-placeholder" aria-hidden="true">
-              <div class="thumb-icon">🧬</div>
-              <p>Screenshot: <code>assets/proj-genomics.jpg</code></p>
-            </div>
-            <span class="project-card__badge">UTS Capstone &middot; High Distinction</span>
-          </div>
-
-          <div class="project-card__body">
-            <div class="project-card__header">
-              <h3 class="project-card__title">Cancer Risk Stratification via Multi-Omics</h3>
-              <span class="project-card__year">UTS Capstone &middot; 2025</span>
-            </div>
-
-            <p class="project-card__summary">
-              Analysed multi-omics data from 1,200 colorectal cancer patients across four biological
-              data types. Reduced dimensionality by 80% while retaining meaningful information,
-              identified 3 distinct patient risk groups and used SHAP to examine the most influential
-              biomarkers. The project received a High Distinction.
-            </p>
-
-            <div class="project-card__details">
-              <div class="detail">
-                <p class="detail__label">Outcome</p>
-                <p class="detail__text">80% dimensionality reduction, 3 distinct patient risk groups and 15 influential biomarkers examined per group using SHAP</p>
-              </div>
-              <div class="detail">
-                <p class="detail__label">Grade</p>
-                <p class="detail__text">Awarded a High Distinction as part of the UTS capstone project</p>
-              </div>
-            </div>
-
-            <ul class="project-card__stack" role="list" aria-label="Technologies used">
-              <li><span class="tag tag--mono">Python</span></li>
-              <li><span class="tag tag--mono">Scikit-learn</span></li>
-              <li><span class="tag tag--mono">SHAP</span></li>
-              <li><span class="tag tag--mono">Clustering</span></li>
-              <li><span class="tag tag--mono">PCA</span></li>
-              <li><span class="tag tag--mono">Multi-Omics</span></li>
-            </ul>
-
-            <div class="project-card__footer">
-              <span class="project-link project-link--muted" aria-label="Repository is private — academic work">
-                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" focusable="false">
-                  <rect x="2" y="5" width="8" height="6" rx="1" stroke="currentColor" stroke-width="1.4"/>
-                  <path d="M4 5V3.5a2 2 0 0 1 4 0V5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-                </svg>
-                Private repo (UTS academic work)
-              </span>
-            </div>
-          </div>
+        <article>
+          <div><h3>Nitte Meenakshi Institute of Technology</h3><p class="role">Bachelor of Engineering, Computer Science</p></div>
+          <div class="date">2017 – 2021</div>
         </article>
-
       </div>
-    </div>
-  </section>
-
-
-  <!-- SKILLS -->
-  <section id="skills" class="section" aria-labelledby="skills-title">
-    <div class="section__inner">
-
-      <header class="section__header reveal">
-        <p class="section__tag">03 &middot; Skills</p>
-        <h2 class="section__title" id="skills-title">Technical Stack</h2>
-      </header>
-
-      <div class="skills__grid">
-
-        <div class="skill-group reveal">
-          <p class="skill-group__name" id="skills-analysis">Data Analysis</p>
-          <ul class="skill-group__pills" role="list" aria-labelledby="skills-analysis">
-            <li><span class="pill">SQL</span></li>
-            <li><span class="pill">Python</span></li>
-            <li><span class="pill">Power BI</span></li>
-            <li><span class="pill">Tableau</span></li>
-            <li><span class="pill">Streamlit</span></li>
-            <li><span class="pill">RFM Segmentation</span></li>
-            <li><span class="pill">Cohort Analysis</span></li>
-            <li><span class="pill">A/B Testing</span></li>
-            <li><span class="pill">Variance Analysis</span></li>
-          </ul>
+    </section>
+    <section class="wrap" id="cases" aria-label="Project case studies">
+      <article class="case" id="freshmart" data-label="Retail · Excel">
+        <div class="tools">Excel · Power Query · Power Pivot · DAX</div>
+        <h2>When should a supermarket mark down stock?</h2>
+        <p>On a night shift, you can see which products are still on the shelf at closing time. I wanted to know how much difference an earlier discount could make. I tested that question using six months of simulated data for a fictional grocer called FreshMart.</p>
+        <div class="case-links">
+          <a href="https://github.com/Shakya658/freshmart-retail-waste-analytics" class="button primary" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+          <a class="button" href="assets/freshmart.png" target="_blank" rel="noopener">View dashboard</a>
         </div>
-
-        <div class="skill-group reveal reveal-delay-1">
-          <p class="skill-group__name" id="skills-ml">Machine Learning</p>
-          <ul class="skill-group__pills" role="list" aria-labelledby="skills-ml">
-            <li><span class="pill">Python</span></li>
-            <li><span class="pill">XGBoost</span></li>
-            <li><span class="pill">Scikit-learn</span></li>
-            <li><span class="pill">SHAP</span></li>
-            <li><span class="pill">Optuna</span></li>
-            <li><span class="pill">Pandas</span></li>
-            <li><span class="pill">NumPy</span></li>
-            <li><span class="pill">Predictive Modelling</span></li>
-            <li><span class="pill">Explainable AI</span></li>
-          </ul>
+        <figure class="plot" data-chart='{"labels":["Early","Standard","Late"],"measures":[["Sell-through","%",100,[71.6,64.2,44]],["Value recovered","%",100,[61.4,null,28.1]]],"notes":["Share of discounted units that sold.","Share of the original full-price value recovered. The project reports this figure for early and late markdowns."]}' hidden></figure>
+        <h3>Timing mattered</h3>
+        <p>For every 100 units discounted early, about 72 sold. With a late markdown, only 44 sold. Even after the discount, the early group recovered more than twice as much of its original value.</p>
+        <p>I’d trial earlier discounts in meat and seafood first. That department accounted for 57.1% of waste and shrinkage costs. I’d track gross profit alongside waste to see whether the change pays for itself.</p>
+        <h3>How I built it</h3>
+        <p>I cleaned the sales, stock, markdown and supplier records in Power Query, related them in Excel’s Data Model and built DAX measures that respond to region, category and store filters.</p>
+        <a class="shot" href="assets/freshmart.png" target="_blank" rel="noopener"><img src="assets/freshmart.png" alt="FreshMart Excel dashboard showing sales, waste and markdown performance by product category and region." loading="lazy"></a>
+        <p class="caption">Excel dashboard · Synthetic grocery data · Open image for full size</p>
+      </article>
+      <article class="case" id="harbourmetrics" data-label="Subscriptions · Power BI">
+        <div class="tools">PostgreSQL · Power BI · DAX</div>
+        <h2>Which plan brings in the most revenue?</h2>
+        <p>The most popular plan looked like the obvious place to focus. I built a Power BI report for a simulated subscription business with 2,000 customers over 24 months to see how the answer changed when I looked at revenue.</p>
+        <div class="case-links">
+          <a href="https://github.com/Shakya658/HarbourMetrics" class="button primary" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+          <a class="button" href="assets/proj-harbour.png" target="_blank" rel="noopener">View dashboard</a>
         </div>
-
-        <div class="skill-group reveal reveal-delay-2">
-          <p class="skill-group__name" id="skills-eng">Data Engineering</p>
-          <ul class="skill-group__pills" role="list" aria-labelledby="skills-eng">
-            <li><span class="pill">dbt</span></li>
-            <li><span class="pill">Snowflake</span></li>
-            <li><span class="pill">BigQuery</span></li>
-            <li><span class="pill">PostgreSQL</span></li>
-            <li><span class="pill">GCP</span></li>
-            <li><span class="pill">Apache Airflow</span></li>
-            <li><span class="pill">ETL / ELT</span></li>
-            <li><span class="pill">Medallion Architecture</span></li>
-            <li><span class="pill">Git</span></li>
-          </ul>
+        <figure class="plot" data-chart='{"labels":["Basic","Pro","Enterprise"],"measures":[["Net MRR","$",55000,[29725,49770,44809]],["Subscribers","",1100,[1025,630,226]]],"notes":["Net monthly recurring revenue in the dashboard’s plan table.","Active subscriptions in the same table, 1,881 in total."]}' hidden></figure>
+        <h3>Pro earned the most with 630 subscribers</h3>
+        <p>Basic had more than 1,000 subscribers, but Pro brought in $49,770 per month with just 630. Enterprise came close on $44,809 from only 226 subscribers. A few cancellations there could make a visible dent in revenue.</p>
+        <p>February showed a sharp drop in net monthly recurring revenue. My next step would be to separate cancellations from downgrades by plan before deciding where to focus retention work.</p>
+        <h3>How I built it</h3>
+        <p>I modelled customers, plans and subscription events in PostgreSQL. I then used SQL and DAX to calculate recurring revenue, active subscriptions and churn for a Power BI report.</p>
+        <a class="shot" href="assets/proj-harbour.png" target="_blank" rel="noopener"><img src="assets/proj-harbour.png" alt="Power BI executive summary with a net monthly recurring revenue table by plan and a line chart for January to December." loading="lazy"></a>
+        <p class="caption">Power BI dashboard · Simulated subscription data · Open image for full size</p>
+      </article>
+      <article class="case" id="telecom" data-label="Telecom · Machine learning">
+        <div class="tools">Python · XGBoost · scikit-learn · SHAP · Streamlit</div>
+        <h2>Which customers are likely to leave?</h2>
+        <p>If a retention team has time for 100 calls, which customers should it start with? I used 7,043 records from IBM’s Telco Customer Churn dataset to compare three models and show the reasons behind each prediction.</p>
+        <div class="case-links">
+          <a href="https://github.com/Shakya658/customer-churn" class="button primary" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+          <a class="button" href="assets/proj-churn.png" target="_blank" rel="noopener">App screenshot</a>
         </div>
+        
+        <h3>The threshold changes the call list</h3>
+        <p>About 26.5% of the customers had left. A model could get nearly three quarters of the cases right just by guessing everyone stayed. That’s why I looked at how many leavers the model caught and how often a flagged customer actually left.</p>
+        <p>Short tenure, month-to-month contracts and higher bills were common warning signs. I used SHAP to show which details influenced a particular prediction. Testing a retention offer would be a separate experiment.</p>
+        <h3>How I built it</h3>
+        <p>I compared logistic regression, random forest and XGBoost. I reserved 10% of the data to choose a threshold for each model and held a separate 20% back for the final test. The Streamlit app lets a user change a customer profile and compare model results.</p>
+        <a class="shot" href="assets/proj-churn.png" target="_blank" rel="noopener"><img src="assets/proj-churn.png" alt="Streamlit customer churn prototype with editable customer details, estimated probability and threshold." loading="lazy"></a>
+        <p class="caption">Streamlit app · Example prediction · Open image for full size</p>
+      </article>
+      <article class="case" id="retail" data-label="E-commerce · SQL">
+        <div class="tools">PostgreSQL · Power BI · RFM segmentation</div>
+        <h2>Which customers account for the most revenue?</h2>
+        <p>I started with nine tables and roughly 1.6 million rows from Olist’s Brazilian e-commerce dataset. My aim was to give a retail team one place to compare sales, repeat purchases and deliveries.</p>
+        <div class="case-links">
+          <a href="https://github.com/Shakya658/retail-sql-analytics" class="button primary" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+          <a class="button" href="assets/proj-retail.png" target="_blank" rel="noopener">View dashboard</a>
+        </div>
+        <figure class="plot" data-chart='{"labels":["Champions","Potential loyalists"],"measures":[["Customers","%",30,[12.3,24.8]],["Revenue","%",30,[21.1,8.6]]],"notes":["Share of all customers in two selected segments. Scale ends at 30%.","Share of total revenue from the same segments. Scale ends at 30%."]}' hidden></figure>
+        <h3>A smaller group accounted for more sales</h3>
+        <p>Customers in the Champions segment made up 12.3% of the customer base and generated 21.1% of sales. Potential Loyalists were twice as numerous but accounted for only 8.6% of sales.</p>
+        <p>I’d offer a second-purchase discount to a random sample of Potential Loyalists. I’d then compare repeat orders and profit with a group that didn’t get the offer.</p>
+        <h3>How I built it</h3>
+        <p>I used PostgreSQL to keep raw, cleaned and reporting tables separate. Window functions let me score customers by recency, frequency and spend. I built five Power BI pages on top. For the geographic views, I mapped Brazilian state codes to Australian labels as a demonstration. The transactions are Brazilian.</p>
+        <a class="shot" href="assets/proj-retail.png" target="_blank" rel="noopener"><img src="assets/proj-retail.png" alt="Retail executive dashboard showing revenue, orders, fulfilment and on-time delivery in a demonstration using Australian region labels." loading="lazy"></a>
+        <p class="caption">Power BI · Olist orders with simulated region labels · Open image for full size</p>
+      </article>
+      <article class="case" id="readmission" data-label="Health · Machine learning">
+        <div class="tools">Python · XGBoost · Optuna · SHAP · Streamlit</div>
+        <h2>Who returns to hospital within 30 days?</h2>
+        <p>I built a research prototype using historical diabetes data from 130 US hospitals and care networks. The most useful part of the project was seeing how much the choice of evaluation metric changed the result.</p>
+        <div class="case-links">
+          <a href="https://github.com/Shakya658/clinical-readmission-risk" class="button primary" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+          <a class="button" href="assets/proj-clinical.png" target="_blank" rel="noopener">App screenshot</a>
+        </div>
+        <figure class="plot" data-chart='{"labels":["Logistic","Random forest","XGBoost"],"measures":[["Recall","%",100,[52.8,0.1,55.4]],["ROC AUC","auc",1,[0.662,0.639,0.665]]],"notes":["Share of actual readmissions identified at the evaluated thresholds.","How well the models ranked cases. A value of 0.5 is chance performance."]}' hidden></figure>
+        <h3>A small gap hid a large difference</h3>
+        <p>Random forest ranked cases only slightly worse than XGBoost, yet at the evaluated threshold it identified just 0.1% of readmissions. Tuned XGBoost identified 55.4%. Looking at recall made that difference hard to miss.</p>
+        <p>The best ROC AUC was 0.665. I built this prototype for research and learning only. It’s unsuitable for clinical decisions.</p>
+        <h3>How I built it</h3>
+        <p>I started with 101,766 encounters and retained one eligible visit per person to reduce overlap between training and test data. That left 66,860 unique patients. I used Optuna to tune XGBoost and SHAP to explain individual predictions.</p>
+        <a class="shot" href="assets/proj-clinical.png" target="_blank" rel="noopener"><img src="assets/proj-clinical.png" alt="Educational Streamlit prototype with an example prediction and a SHAP waterfall chart." loading="lazy"></a>
+        <p class="caption">Research prototype · Example only · Open image for full size</p>
+      </article>
+      <article class="case" id="genomics" data-label="UTS · Capstone">
+        <div class="tools">Python · scikit-learn · PCA · Clustering · SHAP</div>
+        <h2>Can molecular data reveal patient groups?</h2>
+        <p>For my master’s capstone at UTS, I worked with four types of molecular data from 1,200 patients with colorectal cancer. I wanted to know whether the measurements pointed to distinct risk groups.</p>
+        <div class="case-links">
+          <a class="button primary" href="mailto:shirishshakya4@gmail.com?subject=UTS%20capstone">Ask about the project</a>
+          
+        </div>
+        
+        <h3>Three groups emerged</h3>
+        <p>I reduced the number of dimensions by 80% before clustering. The analysis identified three groups, and I used SHAP to look at the 15 most influential biomarkers for each group.</p>
+        <p>The groups were a starting point for research. Testing their stability in another dataset would be essential before drawing wider conclusions.</p>
+        <h3>About the capstone</h3>
+        <p>This project received a High Distinction in the Master of Data Science and Innovation at the University of Technology Sydney. The academic repository is private. I can talk through the modelling choices and what I learned.</p>
+        
+      </article>
+    </section>
+  </main>
 
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-content">
+        <div>
+          <h2>Get in touch<span>.</span></h2>
+          <p>I’m based in Sydney and open to data analyst and business intelligence roles across Australia.</p>
+          <div class="email">
+            <a href="mailto:shirishshakya4@gmail.com">shirishshakya4@gmail.com</a>
+            <button id="copy-email" aria-label="Copy email address" title="Copy email address" hidden><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+            <span class="copy-feedback" role="status"></span>
+          </div>
+        </div>
+        <div class="contact-links">
+          <a href="https://github.com/Shakya658" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/shirish-man-shakya/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="assets/Shirish_Man_Shakya_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        </div>
       </div>
-    </div>
-  </section>
-
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section" aria-labelledby="experience-title">
-    <div class="section__inner">
-
-      <header class="section__header reveal">
-        <p class="section__tag">04 &middot; Experience</p>
-        <h2 class="section__title" id="experience-title">Work History</h2>
-      </header>
-
-      <div class="timeline" role="list" aria-label="Work history">
-
-        <!-- Role 1 -->
-        <div class="timeline__item reveal" role="listitem">
-          <div class="timeline__marker" aria-hidden="true">
-            <span class="timeline__dot"></span>
-            <span class="timeline__line"></span>
-          </div>
-          <div class="timeline__meta">
-            <time class="timeline__date" datetime="2022-08/2024-07">Aug 2022 – Jul 2024</time>
-            <p class="timeline__company">Invisible Technologies</p>
-            <p class="timeline__location">Remote (Contract)</p>
-          </div>
-          <div class="timeline__content">
-            <p class="timeline__role">Agent Operator – Data Operations & Automation</p>
-            <ul class="timeline__points">
-              <li>Automated billing-data extraction from PDF documents using Python and pdfplumber, reducing manual handling and improving the preparation of analysis-ready outputs.</li>
-              <li>Validated extracted records for accuracy, completeness and consistency before they entered client reporting and compliance workflows.</li>
-              <li>Standardised data-processing workflows and investigated data-quality exceptions across enterprise client engagements.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Role 2 -->
-        <div class="timeline__item reveal reveal-delay-1" role="listitem">
-          <div class="timeline__marker" aria-hidden="true">
-            <span class="timeline__dot"></span>
-            <span class="timeline__line"></span>
-          </div>
-          <div class="timeline__meta">
-            <time class="timeline__date" datetime="2023-07">Jul 2023 – Present</time>
-            <p class="timeline__company">Coles Supermarkets</p>
-            <p class="timeline__location">Sydney, NSW</p>
-          </div>
-          <div class="timeline__content">
-            <p class="timeline__role">Night Fill Team Member</p>
-            <ul class="timeline__points">
-              <li>Developed firsthand understanding of Coles store operations, stock movement and retail execution while maintaining approximately 20&nbsp;hours of employment per week alongside full-time postgraduate study.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Role 3 -->
-        <div class="timeline__item reveal reveal-delay-2" role="listitem">
-          <div class="timeline__marker" aria-hidden="true">
-            <span class="timeline__dot"></span>
-          </div>
-          <div class="timeline__meta">
-            <time class="timeline__date" datetime="2020-03/2022-08">Mar 2020 – Aug 2022</time>
-            <p class="timeline__company">Tripura Secondary School</p>
-            <p class="timeline__location">Kathmandu, Nepal</p>
-          </div>
-          <div class="timeline__content">
-            <p class="timeline__role">IT Systems &amp; Data Supervisor</p>
-            <ul class="timeline__points">
-              <li>Designed and maintained school databases, reporting processes and IT systems.</li>
-              <li>Led the migration to remote operations during COVID-19 for more than 50 students and staff.</li>
-            </ul>
-          </div>
-        </div>
-
+      <div class="base">
+        <span>© 2026 Shirish Man Shakya</span>
+        <span class="local"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg> Sydney <time id="sydney"></time></span>
+        <a href="#top">Back to top</a>
       </div>
-
-      <!-- Education -->
-      <header class="section__subheader reveal">
-        <p class="section__tag">Education</p>
-      </header>
-
-      <div class="edu__list" role="list" aria-label="Education history">
-
-        <div class="edu-card reveal" role="listitem">
-          <div class="edu-card__left">
-            <p class="edu-card__degree">Master of Data Science and Innovation</p>
-            <p class="edu-card__school">University of Technology Sydney (UTS)</p>
-          </div>
-          <div class="edu-card__right">
-            <time class="edu-card__date" datetime="2023-06/2025-06">Jun 2023 – Jun 2025</time>
-            <span class="edu-card__badge">GPA 6.09 / 7.0 &middot; Academic Excellence Scholarship</span>
-          </div>
-        </div>
-
-        <div class="edu-card reveal reveal-delay-1" role="listitem">
-          <div class="edu-card__left">
-            <p class="edu-card__degree">Professional Year Program, Information Technology</p>
-            <p class="edu-card__school">QIBA &middot; Sydney, NSW</p>
-          </div>
-          <div class="edu-card__right">
-            <time class="edu-card__date" datetime="2026-01">Jan 2026 – Present</time>
-            <span class="edu-card__badge edu-card__badge--active">In Progress</span>
-          </div>
-        </div>
-
-        <div class="edu-card reveal reveal-delay-2" role="listitem">
-          <div class="edu-card__left">
-            <p class="edu-card__degree">Bachelor of Engineering, Computer Science</p>
-            <p class="edu-card__school">Nitte Meenakshi Institute of Technology &middot; India</p>
-          </div>
-          <div class="edu-card__right">
-            <time class="edu-card__date" datetime="2017-06/2021-06">Jun 2017 – Jun 2021</time>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-
-  <!-- CONTACT -->
-  <section id="contact" class="section section--last" aria-labelledby="contact-title">
-    <div class="section__inner">
-
-      <header class="section__header reveal">
-        <p class="section__tag">05 &middot; Contact</p>
-        <h2 class="section__title" id="contact-title">Get in Touch</h2>
-      </header>
-
-      <div class="contact__grid">
-        <div class="contact__text reveal">
-          <p>
-            I'm currently looking for Data Analyst, BI Analyst and related analytics opportunities
-            across Australia. If you have an opportunity or would like to talk data, my inbox is open.
-          </p>
-          <a
-            href="assets/Shirish_Man_Shakya_Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn--primary contact__resume-btn"
-            aria-label="View Shirish Man Shakya's resume (opens in a new tab)"
-          >
-            View Resume
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" focusable="false">
-              <path d="M7 1v9M4 7l3 3 3-3M1 12h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </div>
-
-        <address class="contact__links reveal reveal-delay-2">
-          <a href="mailto:shirishshakya4@gmail.com" class="contact-link">
-            <span class="contact-link__icon" aria-hidden="true">✉️</span>
-            <span class="contact-link__label">Email</span>
-            <span class="contact-link__value">shirishshakya4@gmail.com</span>
-          </a>
-          <a href="https://linkedin.com/in/shirish-man-shakya" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="LinkedIn profile (opens in new tab)">
-            <span class="contact-link__icon" aria-hidden="true">🔗</span>
-            <span class="contact-link__label">LinkedIn</span>
-            <span class="contact-link__value">shirish-man-shakya</span>
-          </a>
-          <a href="https://github.com/Shakya658" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="GitHub profile (opens in new tab)">
-            <span class="contact-link__icon" aria-hidden="true">💻</span>
-            <span class="contact-link__label">GitHub</span>
-            <span class="contact-link__value">Shakya658</span>
-          </a>
-        </address>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- FOOTER -->
-  <footer class="footer" role="contentinfo">
-    <div class="footer__inner">
-      <p class="footer__name">Shirish Man Shakya</p>
-      <p class="footer__copy">&copy; <span id="footerYear"></span> &middot; Built with HTML &amp; CSS &middot; Sydney, NSW</p>
     </div>
   </footer>
 
-  <script src="assets/main.js"></script>
+  <dialog id="reader" aria-labelledby="case-title">
+    <div class="read-bar">
+      <span class="mono" id="case-label"></span>
+      <button aria-label="Close project" class="dismiss" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="read-body"></div>
+  </dialog>
 </body>
 </html>
